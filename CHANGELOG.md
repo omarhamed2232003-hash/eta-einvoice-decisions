@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.2
+
+- The release notes opening paragraph still said the coverage table is generated
+  and checked by tests, which the corrected bullet below it contradicts. Fixed,
+  because this text is published as the release body.
+
 ## 0.11.1
 
 - `docs/RELEASE_NOTES_DRAFT.md` had a claim the repository does not support: it

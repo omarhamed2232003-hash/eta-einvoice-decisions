@@ -4,7 +4,7 @@
 
 ## What this is
 
-A dated, sourced dataset of Egyptian Tax Authority e-invoice and e-receipt decisions: 32 decisions (9 e-invoice, 23 e-receipt), each with its issuer, issue date, effective date, verification level and the official source it came from. Every row is `document_read` — the decision text itself was read, not a summary of it. A read-only CLI queries the dataset; a timeline and a coverage table are generated from it and checked by tests.
+A dated, sourced dataset of Egyptian Tax Authority e-invoice and e-receipt decisions: 32 decisions (9 e-invoice, 23 e-receipt), each with its issuer, issue date, effective date, verification level and the official source it came from. Every row is `document_read` — the decision text itself was read, not a summary of it. A read-only CLI queries the dataset; the timeline is generated from it and checked by a test, and the coverage table is written by hand against the Authority's two decision pages.
 
 ## What is in it
 
