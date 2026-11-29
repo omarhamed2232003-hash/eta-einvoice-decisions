@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.3
+
+- README corrections from the independent review, one of them a real
+  contradiction: the "known limits" section said decision 188/2020's text had
+  not been retrieved, while the body of the same README and the data record say
+  it was read from a scan of the Gazette issue. The data is right; the limit is
+  corrected. Also: a link whose text named two documents but pointed at one is
+  split into two links; "الأساس القانوني للمنظومة كلها" narrowed to what the data
+  shows (the earliest e-invoice mandate decision in this dataset); "مجمّعة"
+  smoothed to "جُمعت".
+- STATUS.md carried the same wrong claim about 188/2020 and is corrected.
+
 ## 0.11.2
 
 - The release notes opening paragraph still said the coverage table is generated

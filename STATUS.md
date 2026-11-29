@@ -1,6 +1,6 @@
 # Where this stands
 
-As of 28 November 2026. Version 0.11.2. **No tag, no release, no visibility change.**
+As of 28 November 2026. Version 0.11.3. **No tag, no release, no visibility change.**
 
 ## Verified, and how
 
@@ -16,7 +16,7 @@ As of 28 November 2026. Version 0.11.2. **No tag, no release, no visibility chan
 
 ## Not verified
 
-- **Decision 188/2020**: its text has not been retrieved; it is cited as a basis in other decisions and the row says so.
+- **Decision 188/2020**: its text was read from a scan of the Official Gazette issue hosted by another publisher, not from an Authority file. The record names the issue, date and page, and the validator refuses a gazette source without them. The issue date in the scan is 26 March 2020 while press reports on 30 March described it as published that day; the row records both and follows the scan.
 - **Not tax or legal advice**, and not affiliated with the Authority. The README and the release notes both say this; keep them saying it.
 - Coverage stops at 27 November 2026. Decisions published later are not included.
 
